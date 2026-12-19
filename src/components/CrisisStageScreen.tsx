@@ -196,7 +196,7 @@ export const CrisisStageScreen: React.FC<CrisisStageScreenProps> = ({
 
         {/* Stage Title Row */}
         <div className="flex items-center justify-between mt-2">
-          <h1 className="font-display text-[18px] font-bold text-[#2B1829]">
+          <h1 data-cy="stage-title" className="font-display text-[18px] font-bold text-[#2B1829]">
             {stage.headerTitle}
           </h1>
           <span className="bg-[#F7C1BB] border border-[#C04332] text-[#8A1C10] font-mono text-[10px] font-bold px-2 py-0.5 rounded uppercase">
